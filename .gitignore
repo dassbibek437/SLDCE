@@ -1,0 +1,17 @@
+﻿# Python cache
+__pycache__/
+.ipynb_checkpoints/
+
+# Virtual environments
+final_year_env/
+venv/
+
+# Environment files
+.env
+
+# Raw / large data
+data/raw/
+
+# OS files
+Thumbs.db
+.DS_Store
