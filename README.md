@@ -5,6 +5,40 @@ SLDCE is a data-centric machine learning framework that improves model reliabili
 
 ## Key Idea
 The model does not learn from corrections directly. Human decisions are applied to the dataset, and the model is retrained on the cleaned data. The model always follows the data.
+# **IMPORTANT-->“The SLDCE pipeline is fully configuration-driven. To apply it to a new dataset or model, only the configuration file needs to be updated. The notebooks remain unchanged.”**
+config/*.yaml
+   │
+   ▼
+Notebook 01
+(Config-based data loading & preprocessing)
+   │
+   ▼
+Notebook 02
+(Model training from config)
+   │
+   ▼
+Notebook 03–05
+(Signal generation & fusion)
+   │
+   ▼
+Notebook 06
+(Suggestion engine)
+   │
+   ▼
+app.py
+(Human-in-the-loop review)
+   │
+   ▼
+memory_snapshot.csv
+(Final human ground truth)
+   │
+   ▼
+Notebook 08
+(Apply corrections)
+   │
+   ▼
+Notebook 09
+(Retrain & evaluate)
 
 ## Human Decisions
 - ACCEPT: Sample is valid and label is correct (no change)
@@ -33,6 +67,7 @@ Only CORRECT and REMOVE modify the dataset.
 - Improvement: **+0.28%**
 
 The marginal improvement indicates that the dataset was already relatively clean and that SLDCE preserves clean data while correcting only genuine errors.
+Since most samples were accepted without modification and no review samples were corrected or removed, the cleaned dataset remained largely similar to the original dataset. Therefore, only a marginal improvement in accuracy was observed.
 
 ## Dataset
 UCI Adult Income Dataset (`<=50K`, `>50K`)
