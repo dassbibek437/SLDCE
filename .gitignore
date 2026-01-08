@@ -9,8 +9,6 @@ venv/
 # Environment files
 .env
 
-# Raw / large data
-data/raw/
 
 # OS files
 Thumbs.db
